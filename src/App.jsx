@@ -1,6 +1,6 @@
 import './index.css'
 
-const WHATSAPP_NUMBER = '221775238201' // ← Remplace par ton vrai numéro
+const WHATSAPP_NUMBER = '221788999516' // ← Remplace par ton vrai numéro
 
 const services = [
   {
